@@ -1,0 +1,13 @@
+<suite name="Automation Test Suite" parallel="tests" thread-count="5">
+
+    <suite name="Automation Test Suite" parallel="methods" thread-count="5">
+
+    <test name="All Tests">
+        <classes>
+            <class name="com.Tests.LoginTests"/>
+            <class name="com.Tests.DashboardTests"/>
+        </classes>
+    </test>
+
+</suite>
+</suite>
